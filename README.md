@@ -1,3 +1,5 @@
+**This list is no longer updated** and the repository is archived. Live, searchable jobs read from employers' own hiring systems are at [jobsglitch.com](https://jobsglitch.com/jobs?utm_source=github&utm_medium=archived-list&utm_campaign=awesome-remote-jobs). New grad and entry-level US tech jobs: [Jobsglitch/new-grad-tech-jobs-usa](https://github.com/Jobsglitch/new-grad-tech-jobs-usa).
+
 # Awesome remote jobs
 
 Companies hiring for remote roles right now, taken from their own career pages and rebuilt every day. A company appears only while it has open roles that its own posting calls remote; closed roles drop off.
